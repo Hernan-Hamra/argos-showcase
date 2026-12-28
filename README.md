@@ -1,6 +1,6 @@
 # ARGOS
 
-**Personal AI assistant + business automation platform. Running in production.**
+**Multi-agent system for business process automation. Built from scratch, in daily real use.**
 
 End-to-end AI platform that orchestrates specialized agents and integrates multiple channels (Telegram, WhatsApp, email, web) into a single coherent system. Built ground-up for a real use case: personal productivity + Argentine public-sector bid preparation.
 
@@ -48,11 +48,11 @@ A unified assistant that:
 
 ## Stack
 
-**Backend** · Python · FastAPI · PostgreSQL · SSE streaming
+**Backend** · Python · FastAPI · PostgreSQL + pgvector · SSE streaming
 **Frontend** · Vue 3 + Vuetify + Pinia + Vite + TypeScript
-**AI** · Anthropic Claude (Opus / Sonnet / Haiku) with prompt caching
-**Integrations** · Telegram · WhatsApp (via Baileys) · IMAP / SMTP email · Audio transcription
-**Infra** · Docker Compose · Digital Ocean · nginx · supervisord
+**AI** · Anthropic Claude (Opus / Sonnet / Haiku) with prompt caching · MCP · hybrid RAG
+**Integrations** · Telegram · WhatsApp (via Baileys) · Gmail (IMAP / SMTP) · Audio transcription · Odoo ERP
+**Infra** · Docker · DigitalOcean · nginx · GitHub Actions
 
 ## Key technical decisions
 
@@ -68,10 +68,13 @@ A unified assistant that:
 
 ## Results
 
-- **Running in production** (Digital Ocean) since early 2026.
-- **Multi-channel integration** operational (web, Telegram, WhatsApp, email).
-- **Shared protocol base** validated and growing.
-- **Multi-user ready**: isolated schemas, multi-layer security.
+- **In daily real use** to manage projects and public tenders for a technology company.
+- **120 tools** available via MCP.
+- **20 state machines** for tenders, quotes, tasks and communications: no step is skipped and every transition is logged.
+- **270+ automated controls**, with human approval for irreversible actions. A repeated error becomes a new control, with its own test.
+- **Channels:** WhatsApp, Telegram, Gmail, web and audio, plus integration with the Odoo ERP.
+
+Built with [AIEF](https://github.com/Hernan-Hamra/aief-showcase), my own platform for software engineering with AI agents.
 
 ---
 
